@@ -1,0 +1,233 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+li {
+    list-style-type: none;
+}
+
+.container {
+    width: 1240px;
+    margin: 0 auto;
+    padding: 18px 120px;
+}
+
+.header {
+    position: sticky;
+    top: 0;
+    background: white;
+    backdrop-filter: blur(12px);
+}
+
+.nav__wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+}
+
+.nav__ul {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.nav__btn {
+    padding: 18px 30px;
+    background-color: #299764;
+    border-radius: 100px;
+    gap: 8px;
+    border: none;
+}
+
+.nav__moon {
+    border-radius: 100px;
+    padding: 18px 18px;
+    background-color: #F5F5F5;
+}
+
+.nav__info {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.hero {
+    background-image: url("./malibu.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 30px;
+    margin: 20px 80px;
+
+}
+
+.hero__title {
+    text-align: center;
+    color: white;
+    padding-top: 60px;
+    padding-bottom: 10px;
+}
+
+.hero__desc {
+    text-align: center;
+    color: white;
+    padding-bottom: 346px;
+}
+
+.nav__line {
+    margin-bottom: 20px;
+}
+
+.hero__search {
+    width: 27px;
+}
+
+.hero__btn {
+    display: flex;
+    background-color: green;
+    border: none;
+    padding: 14px;
+    border-radius: 100px;
+    position: absolute;
+    bottom: -10.9%;
+    right: 22.6%;
+}
+
+.hero__inp {
+    padding: 22px 318px 22px 30px;
+    border-radius: 100px;
+    border: none;
+    position: absolute;
+    bottom: -11%;
+    right: 22%;
+}
+
+.hero__wrapper {
+    position: relative;
+}
+
+.hero__left {
+    background-color: white;
+    padding: 14px 16px;
+    border-radius: 100px;
+    position: absolute;
+    bottom: 7%;
+    right: 7%;
+}
+
+.hero__right {
+    background-color: white;
+    padding: 14px 16px;
+    border-radius: 100px;
+    position: absolute;
+    bottom: 7%;
+    right: 2%;
+}
+
+.title {
+    text-align: center;
+    margin-top: 100px;
+    margin-bottom: 10px;
+}
+
+.desc {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.btns {
+    margin-left: 310px;
+    margin-bottom: 24px;
+}
+
+.btn {
+    color: white;
+    background-color: #299764;
+    border-radius: 100px;
+    padding: 19px 33px;
+    border: none;
+    margin-right: 16px;
+}
+
+.btn-t {
+    color: black;
+    border-radius: 100px;
+    padding: 19px 33px;
+    border: none;
+    margin-right: 16px;
+}
+
+
+.card {
+    width: 387px;
+    border-radius: 16px;
+    background-color: #F5F5F5;
+}
+
+.card-title {
+    padding: 30px 24px 8px 24px;
+}
+
+.card-desc {
+    padding: 8px 24px 16px 24px;
+}
+
+.card-inf {
+    display: flex;
+    align-items: center;
+}
+
+.card-info {
+    padding-top: 16px;
+    padding-left: 56px;
+    padding-bottom: 24px;
+}
+
+.img-gear {
+    padding-left: 60px;
+    width: 90px;
+    gap: 12px;
+}
+
+.gear {
+    display: flex;
+    align-items: center;
+}
+
+.cardss {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.btn-q {
+    color: white;
+    background-color: #299764;
+    border-radius: 100px;
+    padding: 18px 30px;
+    border: none;
+    margin: 40px 514px 160px 514px;
+}
+
+.full-img {
+    width: 1200px;
+}
+
+.new-title {
+    padding: 160px 150px 30px 120px;
+}
+
+.ul {
+    display: flex;
+    align-items: center;
+    gap: 66px;
+}
